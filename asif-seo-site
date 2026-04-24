@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Asif SEO</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<nav>
+  <strong>Asif SEO</strong>
+  <div>
+    <a href="about.html">About</a>
+    <a href="services.html">Services</a>
+    <a href="case.html">Case</a>
+    <a href="contact.html">Contact</a>
+  </div>
+</nav>
+
+<section class="hero fade">
+  <h1>Asif SEO</h1>
+  <h2>I Help Websites Rank, Grow, and Get Leads Organically</h2>
+  <p>SEO Specialist helping businesses grow from zero.</p>
+  <a href="https://wa.me/923080698520" class="btn">Message on WhatsApp</a>
+</section>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+<title>About</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<nav>
+  <strong>Asif SEO</strong>
+  <div>
+    <a href="index.html">Home</a>
+    <a href="services.html">Services</a>
+    <a href="contact.html">Contact</a>
+  </div>
+</nav>
+
+<section class="fade">
+<h2>About Me</h2>
+<p>I am an SEO Specialist helping businesses grow using organic strategies.</p>
+</section>
+
+<script src="js/script.js"></script>
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+<title>Services</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<nav>
+<strong>Asif SEO</strong>
+</nav>
+
+<section class="fade">
+<h2>Services</h2>
+
+<div class="grid">
+<div class="card">Keyword Research</div>
+<div class="card">On-Page SEO</div>
+<div class="card">Technical SEO</div>
+<div class="card">Full SEO Management</div>
+</div>
+
+</section>
+
+<script src="js/script.js"></script>
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+<title>Case Study</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<nav><strong>Asif SEO</strong></nav>
+
+<section class="fade">
+<h2>LTR Mini Cab</h2>
+
+<div class="case">
+Started from idea and built SEO strategy from scratch. Achieved progress in 3 months.
+</div>
+
+</section>
+
+<script src="js/script.js"></script>
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+<title>Testimonials</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<nav><strong>Asif SEO</strong></nav>
+
+<section class="fade">
+<h2>Testimonials</h2>
+
+<div class="grid">
+<div class="card">Great SEO work</div>
+<div class="card">Improved rankings</div>
+</div>
+
+</section>
+
+<script src="js/script.js"></script>
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+<title>Contact</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<nav><strong>Asif SEO</strong></nav>
+
+<section class="center fade">
+<h2>Contact Me</h2>
+
+<a href="https://wa.me/923080698520" class="whatsapp">
+Chat on WhatsApp
+</a>
+
+</section>
+
+<script src="js/script.js"></script>
+</body>
+</html>
+:root{
+  --blue:#2563eb;
+  --dark:#111827;
+  --muted:#6b7280;
+  --light:#f5f9ff;
+}
+
+*{margin:0;padding:0;box-sizing:border-box;}
+
+body{
+  font-family:'Segoe UI',Calibri,sans-serif;
+  color:var(--dark);
+  background:#fff;
+}
+
+/* NAV */
+nav{
+  display:flex;
+  justify-content:space-between;
+  padding:15px 40px;
+  border-bottom:1px solid #eee;
+  position:sticky;
+  top:0;
+  background:white;
+  z-index:100;
+}
+
+nav a{
+  margin-left:20px;
+  text-decoration:none;
+  color:var(--muted);
+  font-size:14px;
+}
+
+nav a:hover{color:var(--blue);}
+
+/* HERO */
+.hero{
+  text-align:center;
+  padding:120px 20px;
+  background:linear-gradient(135deg,#f0f6ff,#ffffff);
+}
+
+.hero h1{font-size:42px;}
+.hero h2{color:var(--blue);margin:10px 0;}
+.hero p{color:var(--muted);max-width:600px;margin:auto;}
+
+/* BUTTON */
+.btn{
+  display:inline-block;
+  margin-top:20px;
+  padding:12px 24px;
+  background:var(--blue);
+  color:#fff;
+  border-radius:6px;
+  text-decoration:none;
+}
+
+/* SECTION */
+section{
+  padding:70px 20px;
+  max-width:1000px;
+  margin:auto;
+}
+
+h2{margin-bottom:20px;}
+
+/* GRID */
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:20px;
+}
+
+.card{
+  border:1px solid #eee;
+  padding:20px;
+  border-radius:10px;
+  transition:0.3s;
+}
+
+.card:hover{
+  transform:translateY(-5px);
+  border-color:var(--blue);
+}
+
+/* CASE */
+.case{
+  background:var(--light);
+  padding:20px;
+  border-radius:10px;
+}
+
+/* CONTACT */
+.center{text-align:center;}
+
+.whatsapp{
+  background:#25D366;
+  color:#fff;
+  padding:14px 24px;
+  border-radius:8px;
+  display:inline-block;
+  text-decoration:none;
+}
+
+/* FLOAT BUTTON */
+.float{
+  position:fixed;
+  bottom:20px;
+  right:20px;
+  background:#25D366;
+  color:#fff;
+  padding:14px;
+  border-radius:50%;
+}
+
+/* ANIMATION */
+.fade{
+  opacity:0;
+  transform:translateY(20px);
+  transition:0.6s;
+}
+
+.fade.show{
+  opacity:1;
+  transform:none;
+}
+document.addEventListener("scroll", () => {
+  document.querySelectorAll(".fade").forEach(el => {
+    if (el.getBoundingClientRect().top < window.innerHeight - 100) {
+      el.classList.add("show");
+    }
+  });
+});
